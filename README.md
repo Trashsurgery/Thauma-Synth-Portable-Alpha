@@ -8,9 +8,7 @@ play it with the mouse, the keyboard and MIDI controllers.
 This is an **alpha**: an early build shared with a few friends to try out. Expect rough edges,
 and please tell Athron what you find (see [Reporting problems](#reporting-problems)).
 
-> **Photosensitivity warning.** Thauma makes strobing and flashing light. It is made for club and
-> rave shows, and it is not promised safe for anyone sensitive to flashing light. If you show it
-> to an audience, warn them. See [Flashing light](#flashing-light).
+> Thauma can make flashing light. Warn your audience.
 
 ---
 
@@ -254,7 +252,6 @@ load as before, and Ctrl+F finds a control by either name.
 - **Big screens:** a big window or screen shows the picture sharp instead of soft.
 - **Controls stay where they are** when a list grows.
 - **Short faders** are no longer twitchy.
-- **The Phosphor effect** no longer flickers.
 - **Fill the screen:** F11 now updates the "Fill the screen" setting, so the next start matches.
 - **Escape** closes an open blend list.
 - **The video picker** no longer stalls the panel while it reads a big folder.
@@ -448,22 +445,13 @@ In Settings (F7):
 
 ---
 
-## Flashing light
-
-Thauma makes strobing and flashing light on purpose: it is made for club and rave shows, where
-strobes are part of the night. Nothing in Thauma makes it safe for people sensitive to flashing
-light, so do not show it to anyone on that promise, and warn your audience.
-
-A shader that loops forever can stall your graphics card until Windows resets it, so try new
-shaders before a show, not during one.
-
----
-
 ## Known limits of this alpha
 
 - **Tested on two PCs only.** Your graphics card, screens or Windows may behave differently.
 - **Not tried with real files or hardware yet**: real HAP files and real DXV files exported from
   Resolume, a second webcam, and MIDI controllers plugged in for real.
+- **A shader that loops forever** can stall your graphics card until Windows resets it, so try new
+  shaders before a show, not during one.
 - `README.txt` inside the zip is the long technical manual. Where it disagrees with this page,
   this page is right.
 
